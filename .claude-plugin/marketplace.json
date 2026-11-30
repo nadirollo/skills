@@ -4,7 +4,7 @@
     "name": "Nadir Lloret",
     "email": "nadir.lloret@fastly.com"
   },
-  "description": "Herdr based agentic workflow for managing and orchestrating agent tasks",
+  "description": "Nadir's personal Claude Code plugins: a Herdr-based agent control tower and Dr. Prepper recipe tools",
   "plugins": [
     {
       "name": "control-tower",
@@ -25,6 +25,23 @@
       ],
       "source": "./plugins/control-tower",
       "category": "productivity"
+    },
+    {
+      "name": "dr-prepper",
+      "description": "Add recipes from YouTube videos to Dr. Prepper, a personal meal-prep planner",
+      "version": "0.1.0",
+      "author": {
+        "name": "Nadir Lloret",
+        "email": "nadir.lloret@gmail.com"
+      },
+      "keywords": [
+        "recipes",
+        "meal-prep",
+        "youtube",
+        "dr-prepper"
+      ],
+      "source": "./plugins/dr-prepper",
+      "category": "personal"
     }
   ]
 }

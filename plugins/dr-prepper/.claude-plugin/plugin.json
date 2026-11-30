@@ -1,0 +1,15 @@
+{
+  "name": "dr-prepper",
+  "description": "Add recipes from YouTube videos to Dr. Prepper, a personal meal-prep planner",
+  "version": "0.1.0",
+  "author": {
+    "name": "Nadir Lloret",
+    "email": "nadir.lloret@gmail.com"
+  },
+  "keywords": [
+    "recipes",
+    "meal-prep",
+    "youtube",
+    "dr-prepper"
+  ]
+}
