@@ -6,6 +6,13 @@ All notable changes to the `dr-prepper` plugin will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.1.1] - 2026-12-01
+
+### Added
+
+- `add-recipe` converts US recipes to metric: oz and cups to g/ml, °F to
+  °C with a fan figure, and US ingredient names to UK supermarket ones.
+
 ## [0.1.0] - 2026-11-30
 
 ### Added

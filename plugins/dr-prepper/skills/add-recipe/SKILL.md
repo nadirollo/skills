@@ -58,8 +58,9 @@ Field conventions:
   review" and similar dropped).
 - `servings`, `calories_per_serving`: from the video.
 - `ingredients`: one `{amount, unit, item}` per line.
-  - Metric units as given: `g`, `ml`, `tsp`, `tbsp`, or `whole` for counted
+  - Metric units only: `g`, `ml`, `tsp`, `tbsp`, or `whole` for counted
     items (eggs, onions, cloves). Fractions become decimals (`½ tsp` → `0.5`).
+    US recipes need converting; see "US measures" below.
   - Unquantified items ("to taste", "to serve", cooking spray, a handful of
     herbs): `amount: null`, `unit: null`.
   - Prep notes go after a comma in `item` ("red onion, diced").
@@ -87,6 +88,29 @@ Field conventions:
 
 Fix obvious transcription slips (e.g. "African American pepper" for black
 pepper) and mention each one in the final report.
+
+### US measures
+
+American creators (e.g. Adam Wolfe) write in oz, cups and °F. Convert
+everything to metric, in ingredients and method alike:
+
+- **Weight:** 1 oz = 28.35 g, 1 lb = 454 g. Round to a sensible figure
+  (28 oz chicken → 795 g, 8 oz pasta → 225 g).
+- **Cups:** if the video gives a gram weight in brackets ("1 cup cottage
+  cheese (226g)"), use that. Otherwise liquids are 240 ml per cup (2 cups
+  broth → 480 ml); for solids, convert by the ingredient's weight per cup
+  (e.g. shredded cheese ~110 g, flour ~125 g, rice ~185 g, oats ~90 g).
+- **Spoons:** `tsp` and `tbsp` stay as they are.
+- **Temperatures:** °C = (°F − 32) × 5/9, rounded to the nearest 10 for
+  ovens, with the fan figure 20°C lower: 350°F → "180°C (160°C fan)",
+  375°F → "190°C (170°C fan)", 400°F → "200°C (180°C fan)",
+  425°F → "220°C (200°C fan)". Internal temperatures: 165°F → 74°C.
+- **UK names:** use what a UK supermarket calls it, so the shopping flow
+  finds it: broth → stock, skim milk → skimmed milk, shredded → grated,
+  part-skim mozzarella → light mozzarella, broil → grill, scallions →
+  spring onions, cilantro → coriander, zucchini → courgette, bell pepper
+  → pepper, ground beef/turkey → beef/turkey mince.
+- Say "Converted from US measures (oz, cups, °F) to metric." in `notes`.
 
 ## 4. Pick and crop a photo
 
